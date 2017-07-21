@@ -111,6 +111,8 @@ The goal is to provide a brief outline of the tooling used in order to get you u
     * Get familiar with the grid and the helper classes
   * [React-Bootsrap](https://react-bootstrap.github.io/)
     * Most popular Bootstrap components build for React!
+* Lodash
+ * All data in the Firebase database is stored as an object and Lodash helps anytime you have to iterate.
   
    
       
