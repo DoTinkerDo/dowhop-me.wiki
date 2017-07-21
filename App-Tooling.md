@@ -62,5 +62,15 @@ The goal is to provide a brief outline of the tooling used in order to get you u
       * Need both these packages for linting in editor
         * SublimeLinter
         * SublimeLinter-contrib-eslint
-
-
+* Babel 6 - Transformation of files
+  * Preset plugins used
+    * "react" -> Understands JSX, transforms JSX, removes flow annotations.
+    * "es2015" -> Transpiles ES6 to ES5.
+    * "env" -> Auto pre-fixer for JavaScript -> targets latest 2 browser versions.
+      * As browsers improve, move target forward. This is amazing!
+    * "loose": true -> Don't include huge amount of code for edge cases
+    * "modules": false -> Babel don't transpile modules
+      * No longer needed for Webpack v2 and v3. Webpack will now deal with modules
+      * Allows live code inclusion and tree shaking
+  * Plugins
+    * `transform-class-properties
