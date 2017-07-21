@@ -83,8 +83,8 @@ The goal is to provide a brief outline of the tooling used in order to get you u
       * __Write functions as an ES6 arrow functions__
         * `handleSearchTermChange = (e) => { this.setState({ searchTerm: e.target.value }}`
 * Webpack v3 
-  * Combine, minify, code splitting)
-  *  `$ yarn start`
+  * Combine, minify, code splitting
+  *  `$ yarn start`  
     * Starts the webpack-dev-server with Hot Module Reload and watches for any changes
   * `$ yarn build`
     * creates the production bundle
