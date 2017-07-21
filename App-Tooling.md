@@ -75,7 +75,31 @@ The goal is to provide a brief outline of the tooling used in order to get you u
   * Plugins
     * By using the __transform-class-properties__ plugin we no longer have to write a bunch of boiler plate code 
       to bind the context for functions or write the constructor code!  
-    * <https://babeljs.io/docs/plugins/transform-class-properties/>
+      * <https://babeljs.io/docs/plugins/transform-class-properties/>
       * `transform-class-properties`
-      * [Twitter Future Codemod ](https://twitter.com/thejameskyle/status/854725850826063872)
+      * [Future codemod discussion on Twitter](https://twitter.com/thejameskyle/status/854725850826063872)
+      * __No longer need Class constructor__
+        * Simply add state as `state = { searchTerm: ‘ ’}`
+      * __Write functions as an ES6 arrow functions__
+        * `handleSearchTermChange = (e) => { this.setState({ searchTerm: e.target.value }}`
+* Webpack v3 
+  * Combine, minify, code splitting)
+  *  `$ yarn start`
+    * Starts the webpack-dev-server with Hot Module Reload and watches for any changes
+  * `$ yarn build`
+    * creates the production bundle
+ * Flow - Static type checker
+  * `$ yarn global add flow-typed` or `$ npm install --global flow-typed`
+  * flow-typed is a repo of pre-typed common libraries
+  * `$ flow-typed install` or `$ flow-typed install <type-package-name>`
+  * To add to files
+    * Add `// @flow` to opt-in your file into flow type checking
+    * Use `// $FlowFixMe` to ignore the next line
+      * Try not to use unless you life coding and get stuck!
+  * `$ yarn flow` this command will analyze your files
+  * Add any custom Types to `./flow-typed/types.js`
+  * <https://flow.org/en/docs/frameworks/react/>  
+ 
+   
+      
   
