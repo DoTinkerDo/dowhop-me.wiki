@@ -73,4 +73,9 @@ The goal is to provide a brief outline of the tooling used in order to get you u
       * No longer needed for Webpack v2 and v3. Webpack will now deal with modules
       * Allows live code inclusion and tree shaking
   * Plugins
-    * `transform-class-properties
+    * By using the __transform-class-properties__ plugin we no longer have to write a bunch of boiler plate code 
+      to bind the context for functions or write the constructor code!  
+    * <https://babeljs.io/docs/plugins/transform-class-properties/>
+      * `transform-class-properties`
+      * [Twitter Future Codemod ](https://twitter.com/thejameskyle/status/854725850826063872)
+  
