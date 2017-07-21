@@ -1,3 +1,3 @@
-# Welcome to the DowHop-Me wiki!
+## Welcome to the DowHop-Me!
 
 
