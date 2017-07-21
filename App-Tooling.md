@@ -109,6 +109,8 @@ The goal is to provide a brief outline of the tooling used in order to get you u
   * [SCSS 7-1 Pattern](https://sass-guidelin.es/#the-7-1-pattern)
   * [Bootstrap V3 CSS classes](http://getbootstrap.com/css/)
     * Get familiar with the grid and the helper classes
+  * [React-Bootsrap](https://react-bootstrap.github.io/)
+    * Most popular Bootstrap components build for React!
   
    
       
