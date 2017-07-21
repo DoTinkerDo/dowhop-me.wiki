@@ -27,7 +27,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
       * `$ yarn remove <package>`   
 * PrettierJS   
   * We're using Prettier for code formatting. It takes the code you write, breaks it down into an abstract syntax 
-    tree (AST). Throws away all your code style and prints it back out using a predefined style.   
+    tree (AST). Then throws away all your code styles and prints it back out using a predefined style.   
   * `$ yarn global add prettier`   
   * `$ yarn format`
   * Add the following config file to your editor.   
@@ -50,3 +50,17 @@ The goal is to provide a brief outline of the tooling used in order to get you u
     }  
 }
 ```
+* ESLint - Enforces code styles
+  * Using AirBnB config
+  * `.eslintrc.json`
+  * `$ yarn lint`
+  * To disable a rule use  
+    * `// eslint-disable-line react/no-unused-prop-types`
+  * Sublime integration  
+    * <http://sublimelinter.readthedocs.io/en/latest/>
+    * <https://github.com/roadhump/SublimeLinter-eslint>
+      * Need both these packages for linting in editor
+        * SublimeLinter
+        * SublimeLinter-contrib-eslint
+
+
