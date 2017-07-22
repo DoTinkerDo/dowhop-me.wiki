@@ -85,7 +85,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
 * Webpack v3 
   * Combine, minify, code splitting
   *  `$ yarn start`   
-    * Starts the webpack-dev-server with Hot Module Reload and watches for any changes
+     * Starts the webpack-dev-server with Hot Module Reload and watches for any changes.
   * `$ yarn build`
     * creates the production bundle
  * Flow - Static type checker
@@ -112,7 +112,8 @@ The goal is to provide a brief outline of the tooling used in order to get you u
   * [React-Bootsrap](https://react-bootstrap.github.io/)
     * Most popular Bootstrap components build for React!
 * Lodash
-  * All data in the Firebase database is stored as an object and Lodash helps anytime you have to iterate.
+  * All data in the Firebase database is stored as giant object. Lodash is helpful anytime you have to iterate or 
+   work with these objects.
   
    
       
