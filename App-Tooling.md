@@ -84,7 +84,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
         * `handleSearchTermChange = (e) => { this.setState({ searchTerm: e.target.value }}`
 * Webpack v3 
   * Combine, minify, code splitting
-  *  `$ yarn start`
+  *  `$ yarn start`   
     * Starts the webpack-dev-server with Hot Module Reload and watches for any changes
   * `$ yarn build`
     * creates the production bundle
@@ -95,12 +95,12 @@ The goal is to provide a brief outline of the tooling used in order to get you u
    * To opt-in your file
      * Add `// @flow` to opt-in your file into flow type checking
      * Use `// $FlowFixMe` to ignore the next line
-       * Try not to use unless you life coding and get stuck!
+       * Try not to use unless your life coding and get stuck!
    * `$ yarn flow` this command will analyze your files
    * Add any custom Types to `./flow-typed/types.js`
    * <https://flow.org/en/docs/frameworks/react/>  
  * JSX
-   * Add a JSX syntax highlighter to your code editor
+   * Add a JSX syntax highlighter to your code editor.
     * For Sublime use the Babel package!
 * React-Router V4
   * [Read the tutorial](https://reacttraining.com/react-router/web/guides/philosophy)
