@@ -89,16 +89,16 @@ The goal is to provide a brief outline of the tooling used in order to get you u
   * `$ yarn build`
     * creates the production bundle
  * Flow - Static type checker
-  * `$ yarn global add flow-typed` or `$ npm install --global flow-typed`
-  * flow-typed is a repo of pre-typed common libraries
-  * `$ flow-typed install` or `$ flow-typed install <type-package-name>`
-  * To add to files
-    * Add `// @flow` to opt-in your file into flow type checking
-    * Use `// $FlowFixMe` to ignore the next line
-      * Try not to use unless you life coding and get stuck!
-  * `$ yarn flow` this command will analyze your files
-  * Add any custom Types to `./flow-typed/types.js`
-  * <https://flow.org/en/docs/frameworks/react/>  
+   * `$ yarn global add flow-typed` or `$ npm install --global flow-typed`
+     * flow-typed is a repo of pre-typed common libraries
+     * `$ flow-typed install` or `$ flow-typed install <type-package-name>`
+   * To opt-in your file
+     * Add `// @flow` to opt-in your file into flow type checking
+     * Use `// $FlowFixMe` to ignore the next line
+       * Try not to use unless you life coding and get stuck!
+   * `$ yarn flow` this command will analyze your files
+   * Add any custom Types to `./flow-typed/types.js`
+   * <https://flow.org/en/docs/frameworks/react/>  
  * JSX
    * Add a JSX syntax highlighter to your code editor
     * For Sublime use the Babel package!
