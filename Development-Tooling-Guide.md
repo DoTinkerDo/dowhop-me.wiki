@@ -113,6 +113,11 @@ The goal is to provide a brief outline of the tooling used in order to get you u
     * [Glyphicon Cheat sheet!](http://glyphicons.bootstrapcheatsheets.com/)
   * [React-Bootsrap](https://react-bootstrap.github.io/)
     * Most popular Bootstrap components build for React!
+  * FontAwesome - Scalable vector graphics that can be instantly customized with CSS!
+    * [Check out the selection!](http://fontawesome.io/icons/)
+    * You can include them directly from your CSS
+      * `font-family: 'FontAwesome';`   
+      * ` content: "\f10d";`   
 * Lodash
   * All data in the Firebase database is stored as giant object. Lodash is helpful anytime you have to iterate or 
    work with these objects.
