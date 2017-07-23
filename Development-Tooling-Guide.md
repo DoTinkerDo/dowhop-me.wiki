@@ -114,6 +114,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
 * Lodash
   * All data in the Firebase database is stored as giant object. Lodash is helpful anytime you have to iterate or 
    work with these objects.
+    * <https://lodash.com/docs/4.17.4#map>
   
    
       
