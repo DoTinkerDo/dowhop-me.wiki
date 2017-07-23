@@ -108,7 +108,9 @@ The goal is to provide a brief outline of the tooling used in order to get you u
 * Styling
   * [SCSS 7-1 Pattern](https://sass-guidelin.es/#the-7-1-pattern)
   * [Bootstrap V3 CSS classes](http://getbootstrap.com/css/)
+    * [Bootstrap-Sass Package](https://github.com/twbs/bootstra)
     * Get familiar with the grid and the helper classes
+    * [Glyphicon Cheat sheet!](http://glyphicons.bootstrapcheatsheets.com/)
   * [React-Bootsrap](https://react-bootstrap.github.io/)
     * Most popular Bootstrap components build for React!
 * Lodash
