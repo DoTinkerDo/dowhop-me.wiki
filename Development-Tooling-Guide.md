@@ -30,6 +30,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
 * PrettierJS   
   * We're using Prettier for code formatting. It takes the code you write, breaks it down into an abstract syntax 
     tree (AST). Then throws away all your code styles and prints it back out using a predefined style.   
+  * You can also install PrettierJS in your text editor such as Sublime using package control.
   * `$ yarn global add prettier`   
   * `$ yarn format`
   * Add the following config file to your editor.   
