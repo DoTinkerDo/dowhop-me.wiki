@@ -7,7 +7,7 @@
 ## React Router
 
 * Check out the documentation on dynamic routing using React router [Here](https://reacttraining.com/react-router/web/guides/philosophy)
-** Take a look at `src/index.jsx` and `src/js/App.jsx` to see how we dynamically route our app
+** Take a look at `src/index.jsx` and `src/js/App.jsx` to see how we dynamically route our app **
 
 ## React-Bootstrap
 
