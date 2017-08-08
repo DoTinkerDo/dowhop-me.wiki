@@ -9,7 +9,8 @@ Reactors: Firebase Cloud Functions
 The goal is to provide a brief outline of the tooling used in order to get you up to speed and help out with configuring your local environment.   
 
 * NVM - You want to use a Node version manager. The one I know is NVM but anyone will do. 
-* Install using -- * `$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash`  
+* Install using -- 
+* `$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash`  
   * At the time of this writing Firebase Cloud functions uses node@v6.9.1
   * NVM commands I find useful
     * `$ nvm ls`
