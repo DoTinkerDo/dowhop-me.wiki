@@ -1,4 +1,4 @@
-# Welcome to the DowHop!
+# Welcome to the DoWhop!
 
 
 
