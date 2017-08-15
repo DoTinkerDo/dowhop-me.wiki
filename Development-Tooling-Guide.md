@@ -15,7 +15,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
   * NVM commands I find useful
     * `$ nvm ls`
     * `$ nvm install [current/stable/latest/version-number]`
-    * `$ nvm use v6.9.1`
+    * `$ nvm use v6.11.0`
     * `$ nvm alias default 6.11.0`
     * `$ nvm use default`
 * Yarn
