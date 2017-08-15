@@ -16,7 +16,7 @@ The goal is to provide a brief outline of the tooling used in order to get you u
     * `$ nvm ls`
     * `$ nvm install [current/stable/latest/version-number]`
     * `$ nvm use v6.9.1`
-    * `$ nvm alias default 6.9.1`
+    * `$ nvm alias default 6.11.0`
     * `$ nvm use default`
 * Yarn
   * [Yarn installation instructions](https://yarnpkg.com/lang/en/docs/install/#alternatives-tab)
