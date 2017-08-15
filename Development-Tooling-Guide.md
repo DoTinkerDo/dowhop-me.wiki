@@ -37,8 +37,8 @@ The goal is to provide a brief outline of the tooling used in order to get you u
   * [Prettier editor integration](https://github.com/prettier/prettier#editor-integration)
 ```
 {  
-    "prettier_cli_path": "/Users/current_user/.nvm/versions/node/v6.9.1/bin/prettier",  
-    "node_path": "/Users/current_user/.nvm/versions/node/v6.9.1/bin/node",  
+    "prettier_cli_path": "",  
+    "node_path": "",  
     "auto_format_on_save": true,  
     "prettier_options": {  
       "singleQuote": true,  
