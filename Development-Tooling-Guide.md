@@ -11,12 +11,12 @@ The goal is to provide a brief outline of the tooling used in order to get you u
 * NVM - You want to use a Node version manager. The one I know is NVM but anyone will do. 
 * Install using -- 
 * `$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash`  
-  * At the time of this writing Firebase Cloud functions uses node@v6.9.1
+  * At the time of this writing Firebase Cloud functions uses node@v6.11.1
   * NVM commands I find useful
     * `$ nvm ls`
     * `$ nvm install [current/stable/latest/version-number]`
-    * `$ nvm use v6.11.0`
-    * `$ nvm alias default 6.11.0`
+    * `$ nvm use v6.11.1`
+    * `$ nvm alias default 6.11.1`
     * `$ nvm use default`
 * Yarn
   * [Yarn installation instructions](https://yarnpkg.com/lang/en/docs/install/#alternatives-tab)
